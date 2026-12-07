@@ -1,0 +1,145 @@
+################### Server Info ###################
+# Write Server Build Version.
+serverBuildVersion=1.0.0
+
+################### database setting ###################
+# Set Kind. Default: postgresql
+databaseKind=postgresql
+
+# Set the DataBase Path for server. Default: 127.0.0.1:5432/ems-db
+databasePath=127.0.0.1:5432/smartcandle
+
+# Set the DataBase UserId for server.
+databaseId=
+
+# Set the DataBase UserPassword for server
+databasePassword=
+
+# Set SqlFilePath.(The value of scriptFileCheck should be set to true.) 
+sqlfilepath=/DB/import.sql
+
+################### coap setting ###################
+# Set the local CoAP address. Default: any local address
+coaphostAddress=0.0.0.0/0.0.0.0
+
+# Set the local CoAP port. Default: LwM2m.DEFAULT_COAP_PORT
+coapHostPort=5683
+
+################### coaps setting ###################
+# Set the secure local CoAP address. Default: any local address.
+secureCoaphostAddress=0.0.0.0/0.0.0.0
+
+# Set the secure local CoAP port. Default: LwM2m.DEFAULT_COAP_SECURE_PORT
+secureCoaphostPort=5684
+
+################### x.509 setting ###################
+# Set the key store file. If set, X.509 mode is enabled, otherwise built-in RPK credentials are used.
+keystore=
+
+# Set the key store password.
+keystorePass=
+
+# Set the key store type. Default: DEFAULT_KEYSTORE_TYPE
+keystoreType=
+
+# Set the key store alias to use for server credentials. Default:DEFAULT_KEYSTORE_ALIAS
+keystoreAlias=
+
+# Set the key store alias password to use.
+keystoreAliasPass=
+
+################### jetty setting ###################
+# Set the HTTP address for web server. Default: any local address. Default: any local address.
+webhost=0.0.0.0
+
+# Set the HTTP port for web server. Default: 8080.
+webport=1810
+
+# Set the web directory for web server. Default: webapp resource directory.
+webDirectory=
+
+################### https setting ###################
+# Set the HTTPS port for web server. Default: 8443.
+secureWebPort=1443
+
+# Set the key store file for https certification.
+secureWebStorePath=
+
+# Set the key store password for https certification.
+secureWebStorePass=
+
+# Set an manager password for https authentication.
+secureWebStoreManagerPass=
+
+################### debug mode setting ###################
+# Set the debug mode option(space/debug). Default : space.
+debugMode=
+
+################### dev mode setting ###################
+# Set the developer mode option(space/dev). Default : space.
+devMode=
+
+################### etc server setting ###################
+# Set the version for server. Default: 1.0.
+serverVersion=1.0
+
+# User Start saved observation.
+startObserve=false
+
+# Use Client Resource Update(default : true).
+clientUpdate=true
+
+# Use Client Location Resource Update(default : false).
+locationUpdate=false
+
+# Set Platform(lwm2m/eiot). Default: lwm2m.
+platform=lwm2m
+
+# Use Save DataRecord. Default: true.
+dataRecord=true
+
+################### file upload setting ###################
+# Set the file temporary directory.
+tempDirectory=c:/temp
+
+# Set the file upload directory.
+uploadDirectory=c:/files
+
+################### smartcity file upload setting ###################
+# Set the smartcity file temporary directory.
+tempSmartCityDirectory=./smartcity/tmp
+
+# Set the smartcity file upload directory.
+uploadSmartCityDirectory=./smartcity/upload
+
+################### scheduling setting ###################
+# Set the use Shceduling. Default: false
+schedulingUse=false
+
+# Set the Shceduling type. Default: ft
+schedulingUseType=ft
+
+# Set the Shceduling Expression or interval. Default: 0 0/1 * 1/1 * ? *(fixTime)
+#schedulingExpressionDeleteFile=5 * * * * ? *
+schedulingExpressionDeleteFile=0 0/1 * 1/1 * ? *
+
+################### sms setting ###################
+# Set the smsUseClass.
+smsUseClass=1
+
+# Set the smsSender.
+smsSender=0625305352
+
+# Set the smsUrl1.
+smsUrl1=https://apis.aligo.in/send/
+
+# Set the smsUrl2.
+smsUrl2=https://apis.aligo.in/remain
+
+# Set the smsKey.
+smsKey=xljas6f3xqsxdautpft41llnfv9r9z81
+
+# Set the smsUserId.
+smsUserId=imrbiz01
+
+

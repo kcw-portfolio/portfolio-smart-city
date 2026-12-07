@@ -1,0 +1,11 @@
+package org.eclipse.dex.server.demo.smartcity.base.repositories;
+
+import org.eclipse.dex.server.demo.interceptors.DefaultQuery;
+import org.eclipse.dex.server.demo.interceptors.SessionFactoryAccessable;
+import org.eclipse.dex.server.demo.smartcity.base.models.EliHrfRfhr;
+
+public interface EliHrfRfhrRepository extends DefaultQuery<EliHrfRfhr>, SessionFactoryAccessable{
+
+	public EliHrfRfhr findOneByseq(Long seq);
+
+}

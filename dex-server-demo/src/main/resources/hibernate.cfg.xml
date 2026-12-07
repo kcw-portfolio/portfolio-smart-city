@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+                                         "http://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+ <session-factory>
+  <property name="hibernate.hbm2ddl.auto">update</property>
+  <property name="hibernate.connection.pool_size">100</property>
+  <property name="hibernate.default_schema">public</property>
+  
+  <property name="hibernate.show_sql">false</property> 
+  <property name="hibernate.format_sql">true</property>
+    
+  <mapping class="org.eclipse.dex.server.demo.db.models.HibSecurity"/>   
+  
+  <mapping class="org.eclipse.dex.server.demo.db.models.Setting"/>
+  
+  <mapping class="org.eclipse.dex.server.demo.db.models.Device"/>
+  <mapping class="org.eclipse.dex.server.demo.db.models.DeviceExtendValue"/>
+  
+  <mapping class="org.eclipse.dex.server.demo.db.models.ObservationInfo"/>
+  
+  <mapping class="org.eclipse.dex.server.demo.db.models.Tracker"/>
+  
+  <!-- log --> 
+  <mapping class="org.eclipse.dex.server.demo.db.models.DataRecordCurrentNumber"/>
+  <mapping class="org.eclipse.dex.server.demo.db.models.DataRecordCurrentStr"/>  
+  <mapping class="org.eclipse.dex.server.demo.db.models.DataRecordNumber"/>
+  <mapping class="org.eclipse.dex.server.demo.db.models.DataRecordStr"/>  
+
+  <!--  LwM2M Resource -->
+  <mapping class="org.eclipse.dex.server.demo.db.models.ObjectDefinition"/>   
+  <mapping class="org.eclipse.dex.server.demo.db.models.ObjectPermission"/>   
+  <mapping class="org.eclipse.dex.server.demo.db.models.ResourceDefinition"/>   
+  <mapping class="org.eclipse.dex.server.demo.db.models.ResourcePermission"/>    
+  
+  <!--  Files -->
+  <mapping class="org.eclipse.dex.server.demo.db.models.Firmware"/>
+  <mapping class="org.eclipse.dex.server.demo.db.models.IntegratedFile"/>
+  <mapping class="org.eclipse.dex.server.demo.db.models.TemporaryFile"/>
+  
+  <!-- 권한 처리 관련 -->
+  <mapping class="org.eclipse.dex.server.demo.db.models.User"/>
+  <mapping class="org.eclipse.dex.server.demo.db.models.UserLevel" />  
+  <mapping class="org.eclipse.dex.server.demo.db.models.UserPermission" />
+  <mapping class="org.eclipse.dex.server.demo.db.models.UserPermissionValue" /> 
+  
+  <!--  hierarchy -->
+  <mapping class="org.eclipse.dex.server.demo.db.models.HierarchyGroup" />
+  <mapping class="org.eclipse.dex.server.demo.db.models.HierarchyTitle" />
+  <mapping class="org.eclipse.dex.server.demo.db.models.HierarchyItem" />
+  
+  <!--  LOG -->
+  <mapping class="org.eclipse.dex.server.demo.db.models.ApiAccessLog"/>
+  <mapping class="org.eclipse.dex.server.demo.db.models.LogApis"/>
+  <mapping class="org.eclipse.dex.server.demo.db.models.UserActivateHistories"/>
+  
+  <!--  SMS -->
+  <mapping class="org.eclipse.dex.server.demo.db.models.Sms"/>
+  <mapping class="org.eclipse.dex.server.demo.db.models.SmsTemplate"/>
+  <mapping class="org.eclipse.dex.server.demo.db.models.SmsForm"/>
+    <mapping class="org.eclipse.dex.server.demo.db.models.Camera"/>
+  <!--  SmartCity Tables -->
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.EliFoaForestMap"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.EliHrfRfhr"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.EliKhcAcc"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.EliKmaAws10m"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.EliKmaDfsShrt"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.EliKmaEarthInfm"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.EliKmaInform"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.EliNemEmre"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.EliNemFirs"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.EliRtsaOccurid"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.Er112v"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.Er119"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.Es112MtmdaRecept"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.Es112MtmdaReceptAtch"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.Es112MtmdaReceptAtchTemp"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.Mg"/>
+  <mapping class="org.eclipse.dex.server.demo.smartcity.base.models.ErEvent"/>
+      
+ </session-factory>
+</hibernate-configuration>
